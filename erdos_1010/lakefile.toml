@@ -1,4 +1,4 @@
-name = "Erdos1195ExistsSet"
+name = "Erdos1010Triangles"
 version = "0.1.0"
 defaultTargets = ["Challenge", "Solution"]
 
